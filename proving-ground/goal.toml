@@ -1,0 +1,8 @@
+title = "Four circuit records to beat: thresholds and exact counts of six and seven bits"
+licence = "Apache-2.0"
+statements = "Circuits.Statements"
+# Each question stands alone.
+roots = ["thr3_6_le_12", "maj7_le_16", "ex3_7_le_16", "thr3_7_le_17"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+may_import = ["Circuits"]
+report_to = ""

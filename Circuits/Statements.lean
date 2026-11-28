@@ -1,0 +1,25 @@
+import Circuits.Defs
+
+/-!
+# One named statement per problem
+
+`HasSize n f s` says that some circuit of at most `s` gates computes `f` on `n` inputs.
+-/
+
+open Circuits
+
+/-- A circuit of at most 12 gates decides whether at least 3 of 6 inputs are true. The published record is 13. -/
+abbrev Circuits.thr3_6_le_12.Statement : Prop :=
+  HasSize 6 (atLeast 3) 12
+
+/-- A circuit of at most 16 gates decides whether at least 4 of 7 inputs are true (the majority of seven). The published record is 17. -/
+abbrev Circuits.maj7_le_16.Statement : Prop :=
+  HasSize 7 (atLeast 4) 16
+
+/-- A circuit of at most 16 gates decides whether exactly 3 of 7 inputs are true. The published record is 17. -/
+abbrev Circuits.ex3_7_le_16.Statement : Prop :=
+  HasSize 7 (exactly 3) 16
+
+/-- A circuit of at most 17 gates decides whether at least 3 of 7 inputs are true. The published record is 18. -/
+abbrev Circuits.thr3_7_le_17.Statement : Prop :=
+  HasSize 7 (atLeast 3) 17

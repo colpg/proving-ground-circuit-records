@@ -1,0 +1,5 @@
+.lake/
+*.log
+judge_jobs.json
+__pycache__/
+RecordsCheck.lean
