@@ -11,5 +11,5 @@ note = "Open: nobody is known to have a circuit this small, and nobody is known 
 [source]
 id = "Kulikov, Pechenev, Slezkin: SAT-based circuit local improvement (MFCS 2022)"
 address = "https://github.com/alexanderskulikov/circuit_improvement"
-open_checked = "2026-11-28"
+open_checked = 2026-11-28
 in_words = "Some circuit of at most 17 two-input gates decides whether at least 3 of 7 inputs are true."
