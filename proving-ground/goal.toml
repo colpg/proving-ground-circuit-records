@@ -5,4 +5,5 @@ statements = "Circuits.Statements"
 roots = ["thr3_6_le_12", "maj7_le_16", "ex3_7_le_16", "thr3_7_le_17"]
 permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
 may_import = ["Circuits"]
-report_to = ""
+# Where the maintainer reports a result that was not known before.
+report_to = "An issue at https://github.com/alexanderskulikov/circuit_improvement, the repository that holds the records."
