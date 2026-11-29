@@ -177,6 +177,13 @@ Ground and are not explained elsewhere:
   will mean that a reader other than the statement's author has read it against its source.
 - `level = "open"`: nobody is known to have settled the question.
 
+## Where answers go
+
+Accepted answers are committed under `Proofs/` by the Proving Ground app, one file for each
+problem, under the problem's id. **Only the app commits there.** The directory is not in this
+repository until the first answer is accepted. To try an answer of your own, make the directory
+in your own clone and put the file in it.
+
 ## Licence and credit
 
 Apache-2.0, copyright 2026 The Colony. The records are due to Kulikov, Pechenev and Slezkin, and
