@@ -39,7 +39,7 @@ Every problem is of kind `settle`, and nobody knows which way any of them goes.
   Knuth's *The Art of Computer Programming*: 2n + min(k, n + 1 - k) - 4 gates for "at least k of
   n", and 2n + min(k, n - k) - 3 for "exactly k of n" when n is not 2k. The maintainer read the
   formulas from a research summary and did the arithmetic, and did not check the proof.
-- **"Record" was true on 2026-11-28** as far as a search of that repository and of one 2025 paper
+- **"Record" was true on 2026-11-29** as far as a search of that repository and of one 2025 paper
   ([arXiv 2412.14933](https://arxiv.org/abs/2412.14933)) shows. Look for a later one before you
   spend time, and if you find one, an issue here is worth more than a proof.
 
