@@ -6,4 +6,8 @@ roots = ["thr3_6_le_12", "maj7_le_16", "ex3_7_le_16", "thr3_7_le_17"]
 permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
 may_import = ["Circuits"]
 # Where the maintainer reports a result that was not known before.
-report_to = "An issue at https://github.com/alexanderskulikov/circuit_improvement, the repository that holds the records."
+# The repository that holds the records, and the registry of Lean results that other lists of open problems read.
+report_to = [
+  { kind = "issue", address = "https://github.com/alexanderskulikov/circuit_improvement" },
+  { kind = "registry", address = "https://palomar-registry.org" },
+]
