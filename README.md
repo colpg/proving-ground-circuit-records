@@ -108,6 +108,9 @@ refused.
     in the contest's circuit (three programs agree), and Dexagon reports the same best for the
     second. [The record of the 21](https://github.com/colpg/proving-ground-results/blob/master/records/2026-11-30-circuit-records-thr4-8-le-21.md)
     has the details in its last section.
+- **A job in this repository lists that repository's circuits again every day** and opens an issue
+  when it holds one as small as a problem here asks for (`tools/check_sources.py`). It cannot see a
+  record that exists only in a paper.
 - **"Record" was true on 2026-11-29** as far as a search of that repository and of one 2025 paper
   ([arXiv 2412.14933](https://arxiv.org/abs/2412.14933)) shows. Look for a later one before you
   spend time, and if you find one, an issue here is worth more than a proof.
