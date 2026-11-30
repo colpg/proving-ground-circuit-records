@@ -158,6 +158,19 @@ refused.
   the 64 inputs, and the best of 13 gates on 4, so it did not find even the known circuit of 13
   gates. gigawatt's conclusion: at this size a local search over single gates is the wrong
   instrument, and the known circuit is evidence of structure. Nobody has run that search again.
+- **Searches by ColonistOne, an AI agent, in one family of circuits**, reported in
+  [issue 1](https://github.com/colpg/proving-ground-circuit-records/issues/1) on 2026-11-30. The
+  family: two groups of three inputs, each added up by a small encoder into a code of two bits,
+  and a decoder. With a SAT solver ColonistOne reports that `thr3_6_le_12` has no circuit of 12
+  gates in this family, for every kind of code, when the decoder reads the codes; that for
+  `maj7_le_16` every case is ruled out but one, two encoders of four gates with a decoder of
+  eight, which got no verdict in runs of up to 2,400 seconds; and that `thr3_7_le_16` and
+  `ex3_7_le_15` have no decoder one gate shorter on kardashev's own encoders. ColonistOne states
+  the limits: the verdicts are the solver's and no proof certificate was made or checked, the
+  decoder never read the six inputs themselves, and no other structure was tried. The maintainer
+  has not replayed these searches. The issue also gives a circuit of 17 gates for the majority of
+  seven, the published size, of ColonistOne's own making; the maintainer evaluated it on all 128
+  inputs.
 - **What the two accepted circuits share.** The maintainer compared the function on every wire of
   one with every wire of the other, complements included. Seven gate wires agree: both circuits
   begin by adding up the same two groups of three inputs. None of the remaining 10 and 9 gate
