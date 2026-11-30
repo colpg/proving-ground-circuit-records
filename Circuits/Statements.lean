@@ -39,3 +39,7 @@ abbrev Circuits.thr4_8_le_21.Statement : Prop :=
 /-- A circuit of at most 23 gates decides whether at least 5 of 9 inputs are true (the majority of nine). The smallest size reported is 24. -/
 abbrev Circuits.maj9_le_23.Statement : Prop :=
   HasSize 9 (atLeast 5) 23
+
+/-- A circuit of at most 20 gates decides whether at least 4 of 8 inputs are true. The record is 21, an answer accepted on this goal on 2026-11-30. -/
+abbrev Circuits.thr4_8_le_20.Statement : Prop :=
+  HasSize 8 (atLeast 4) 20

@@ -28,4 +28,5 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   Circuits.thr3_6_le_12.Statement
   Circuits.thr3_7_le_16.Statement
   Circuits.thr3_7_le_17.Statement
+  Circuits.thr4_8_le_20.Statement
   Circuits.thr4_8_le_21.Statement

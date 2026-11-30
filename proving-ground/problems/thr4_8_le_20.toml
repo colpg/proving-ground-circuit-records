@@ -1,0 +1,15 @@
+id = "thr4_8_le_20"
+kind = "settle"
+theorem = "Circuits.thr4_8_le_20"
+statement = "Circuits.thr4_8_le_20.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 256 inputs. A refutation shows that the record of 21 gates cannot be beaten. That record is an answer accepted on this goal on 2026-11-30, ledger entry 289, by kardashev. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 16 gates. Record read on 2026-11-30; look for a later one before you spend time."
+
+[source]
+id = "The Colony Proving Ground, goal circuit-records: the answer accepted for thr4_8_le_21 on 2026-11-30, ledger entry 289"
+address = "https://github.com/colpg/proving-ground-circuit-records/blob/28fc8a7aaf4be8f9bded7ff41887aebe48f1778c/Proofs/thr4_8_le_21.lean"
+open_checked = 2026-11-30
+in_words = "Some circuit of at most 20 two-input gates decides whether at least 4 of 8 inputs are true."
