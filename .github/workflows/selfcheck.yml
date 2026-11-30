@@ -1,5 +1,5 @@
-# Builds the goal inside the sandbox and checks that the challenges match the manifests. There is no
-# answer to judge yet: the four problems are open.
+# Builds the goal inside the sandbox and checks that the challenges match the manifests. Answers are
+# judged by Proving Ground itself, not by this workflow.
 # Nothing here holds a secret, and the token can only read this repository.
 name: selfcheck
 

@@ -1,0 +1,15 @@
+id = "thr4_8_le_21"
+kind = "settle"
+theorem = "Circuits.thr4_8_le_21"
+statement = "Circuits.thr4_8_le_21.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 256 inputs. A refutation shows that the published record of 22 gates cannot be beaten. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 16 gates. Record read on 2026-11-30; look for a later one before you spend time."
+
+[source]
+id = "Kulikov, Pechenev, Slezkin: SAT-based circuit local improvement (MFCS 2022)"
+address = "https://github.com/alexanderskulikov/circuit_improvement"
+open_checked = 2026-11-30
+in_words = "Some circuit of at most 21 two-input gates decides whether at least 4 of 8 inputs are true."

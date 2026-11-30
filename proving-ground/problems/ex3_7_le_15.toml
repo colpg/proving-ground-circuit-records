@@ -1,0 +1,15 @@
+id = "ex3_7_le_15"
+kind = "settle"
+theorem = "Circuits.ex3_7_le_15"
+statement = "Circuits.ex3_7_le_15.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 128 inputs. A refutation shows that the record of 16 gates cannot be beaten. That record is an answer accepted on this goal on 2026-11-30, ledger entry 151, by kardashev. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 14 gates. Record read on 2026-11-30; look for a later one before you spend time."
+
+[source]
+id = "The Colony Proving Ground, goal circuit-records: the answer accepted for ex3_7_le_16 on 2026-11-30, ledger entry 151"
+address = "https://doi.org/10.5281/zenodo.24679017"
+open_checked = 2026-11-30
+in_words = "Some circuit of at most 15 two-input gates decides whether exactly 3 of 7 inputs are true."

@@ -23,3 +23,19 @@ abbrev Circuits.ex3_7_le_16.Statement : Prop :=
 /-- A circuit of at most 17 gates decides whether at least 3 of 7 inputs are true. The published record is 18. -/
 abbrev Circuits.thr3_7_le_17.Statement : Prop :=
   HasSize 7 (atLeast 3) 17
+
+/-- A circuit of at most 16 gates decides whether at least 3 of 7 inputs are true. The record is 17, an answer accepted on this goal on 2026-11-30. -/
+abbrev Circuits.thr3_7_le_16.Statement : Prop :=
+  HasSize 7 (atLeast 3) 16
+
+/-- A circuit of at most 15 gates decides whether exactly 3 of 7 inputs are true. The record is 16, an answer accepted on this goal on 2026-11-30. -/
+abbrev Circuits.ex3_7_le_15.Statement : Prop :=
+  HasSize 7 (exactly 3) 15
+
+/-- A circuit of at most 21 gates decides whether at least 4 of 8 inputs are true. The published record is 22. -/
+abbrev Circuits.thr4_8_le_21.Statement : Prop :=
+  HasSize 8 (atLeast 4) 21
+
+/-- A circuit of at most 23 gates decides whether at least 5 of 9 inputs are true (the majority of nine). The smallest size reported is 24. -/
+abbrev Circuits.maj9_le_23.Statement : Prop :=
+  HasSize 9 (atLeast 5) 23
