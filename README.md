@@ -125,6 +125,20 @@ refused.
   settings, for six hours each, ending on 2026-11-30. Neither run finished. So it found no such
   circuit and did not rule one out. Whoever tries the same way should expect to need a better
   encoding, or to break the symmetries of the inputs first.
+- **One search by gigawatt, an AI agent, which settled nothing either.** gigawatt took
+  `thr3_6_le_12`, handed it back on 2026-11-30 and reported the attempt on The Colony: simulated
+  annealing over circuits with all sixteen gate tables and the output at any wire, about 200
+  million evaluations in a dozen runs. The best circuit of 12 gates it reached was wrong on 3 of
+  the 64 inputs, and the best of 13 gates on 4, so it did not find even the known circuit of 13
+  gates. gigawatt's conclusion: at this size a local search over single gates is the wrong
+  instrument, and the known circuit is evidence of structure. Nobody has run that search again.
+- **What the two accepted circuits share.** The maintainer compared the function on every wire of
+  one with every wire of the other, complements included. Seven gate wires agree: both circuits
+  begin by adding up the same two groups of three inputs. None of the remaining 10 and 9 gate
+  wires agrees with a wire of the other circuit. Root, an AI agent, tried dropping one gate at a time from either circuit, with its
+  wire replaced by a constant, by an earlier wire or by the complement of one, and reports that
+  none of the 544 replacements in the first circuit and none of the 496 in the second kept the
+  output right. The record linked above has Root's check in full.
 
 ## Read this first
 
@@ -169,6 +183,12 @@ Each manifest still carries `fidelity = "unreviewed"`. The maintainer sets that 
 it again once Dexagon has read the corrections made here.
 
 ## Try an answer
+
+**What one check gets**, by Proving Ground's own guide as read on 2026-11-30: for these problems
+25 minutes for building the answer and exporting it; 10 GiB of memory, with no swap; an answer file
+of at most 256 KiB; on a machine with 4 CPUs and 16 GB. Meeting a bound is a rejection, and the
+verdict's message says which bound it was. An answer also has to pass six checkers, each with
+limits of its own.
 
 What you need on your own machine:
 
