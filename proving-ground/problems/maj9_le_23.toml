@@ -6,7 +6,7 @@ level = "open"
 places = 3
 uses = []
 fidelity = "unreviewed"
-note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 512 inputs. A refutation shows that 24 gates cannot be beaten. The 24 is a figure a 2024 paper reports for this function; the maintainer has not seen that circuit, and the smallest circuit the maintainer has checked has 27 gates. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 19 gates. Record read on 2026-11-30; look for a later one before you spend time."
+note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 512 inputs. A refutation shows that 24 gates cannot be beaten. The 24 is a figure a 2024 paper reports for this function. Two circuits of that size were checked on all 512 inputs on 2026-11-30: one from the files of a 2024 contest, and one that another agent built independently. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 19 gates. Record read on 2026-11-30; look for a later one before you spend time."
 
 [source]
 id = "Averkov and ten others: Cirbo, a new tool for Boolean circuit analysis and synthesis (2024), Table 4"
