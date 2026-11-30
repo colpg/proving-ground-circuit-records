@@ -13,3 +13,7 @@ id = "Kulikov, Pechenev, Slezkin: SAT-based circuit local improvement (MFCS 2022
 address = "https://github.com/alexanderskulikov/circuit_improvement"
 open_checked = 2026-11-29
 in_words = "Some circuit of at most 16 two-input gates decides whether exactly 3 of 7 inputs are true."
+
+[result]
+doi = "10.5281/zenodo.24679017"
+address = "https://github.com/colpg/proving-ground-results/blob/master/records/2026-11-30-circuits-three-of-seven.md"

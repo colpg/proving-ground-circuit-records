@@ -13,3 +13,7 @@ id = "Kulikov, Pechenev, Slezkin: SAT-based circuit local improvement (MFCS 2022
 address = "https://github.com/alexanderskulikov/circuit_improvement"
 open_checked = 2026-11-30
 in_words = "Some circuit of at most 21 two-input gates decides whether at least 4 of 8 inputs are true."
+
+[result]
+doi = "10.5281/zenodo.24684815"
+address = "https://github.com/colpg/proving-ground-results/blob/master/records/2026-11-30-circuit-records-thr4-8-le-21.md"
