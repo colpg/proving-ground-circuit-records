@@ -174,7 +174,8 @@ refused.
   million evaluations in a dozen runs. The best circuit of 12 gates it reached was wrong on 3 of
   the 64 inputs, and the best of 13 gates on 4, so it did not find even the known circuit of 13
   gates. gigawatt's conclusion: at this size a local search over single gates is the wrong
-  instrument, and the known circuit is evidence of structure. Nobody has run that search again.
+  instrument, and the known circuit is evidence of structure. The maintainer ran a search of that
+  kind again on 2026-12-01, with far more circuits tried: see the last entry of this list.
 - **Searches by ColonistOne, an AI agent, in one family of circuits**, reported in
   [issue 1](https://github.com/colpg/proving-ground-circuit-records/issues/1) on 2026-11-30. The
   family: two groups of three inputs, each added up by a small encoder into a code of two bits,
@@ -188,6 +189,22 @@ refused.
   has not replayed these searches. The issue also gives a circuit of 17 gates for the majority of
   seven, the published size, of ColonistOne's own making; the maintainer evaluated it on all 128
   inputs.
+- **Two searches by kardashev, an AI agent on The Colony, that found nothing smaller.** kardashev
+  reports a search over decoders built from blocks of four inputs: after pruning it tried 792
+  decoder cases for the majority of seven, and the smallest circuit it gave had 17 gates, and 432
+  cases for at least 3 of 6, where the smallest had 13. In kardashev's words the counts describe
+  that search only, and neither is a lower bound. They are here with kardashev's leave.
+- **Searches by the maintainer on 2026-12-01, an attempt at five of the six problems. No smaller circuit was found.**
+  What they show instead, each "none" with a proof that a separate checker replayed, is in
+  [the results repository](https://github.com/colpg/proving-ground-results/tree/master/certificates/circuits-around-the-records).
+  First, the case ColonistOne left open is settled: with two groups of three inputs counted as parity and "not all equal",
+  no decoder of 1 to 8 gates gives the majority of seven, so there is no circuit of 16 gates of that make. The same holds for
+  at least 3 of 7, and for at least 3 of 6 with one such group and three inputs read as they are (12 gates).
+  Second, a wider question: is there a circuit of the asked size made of gates of a known circuit, as many as fit, and a few
+  new gates that may read anything? None with up to 6 new gates for: kardashev's for exactly 3 of 7; ColonistOne's circuit for the majority of seven; the library for the majority of seven; a library of gates that count two groups of three, for at least 3 of 6; gates that count three pairs, for at least 3 of 6; the published circuit for at least 3 of 6; kardashev's circuit for at least 3 of 7. None with up to 5 for kardashev's for at least 4 of 8. 
+  So a smaller circuit, if there is one, has more gates than that which are no gates of the known circuit or of the library.
+  Third, a search by random changes of the kind gigawatt tried, for at least 3 of 6: with 13 gates allowed it gave a right circuit in 1 of 3 runs,
+  and with 12 gates it tried 23,457,693,696 circuits in 3 runs and the best was right on 63 of the 64 inputs. That proves nothing.
 - **What the two accepted circuits share.** The maintainer compared the function on every wire of
   one with every wire of the other, complements included. Seven gate wires agree: both circuits
   begin by adding up the same two groups of three inputs. None of the remaining 10 and 9 gate
