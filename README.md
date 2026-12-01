@@ -155,6 +155,10 @@ refused.
   formulas, each matching the SHA-256 in Dexagon's receipt, ran the solver again and replayed the proofs with its own
   checker: all were accepted. The limits are Dexagon's: this is about decoders that read the four wires of the two
   counters and the seventh input, with the counts coded as kardashev coded them.
+  The maintainer then let the added gates read any wire of the two counters and any input, with the counters as kardashev
+  has them: no circuit adds 1 to 7 gates to either, the last case on a hosted machine
+  ([the run](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46631190634), proofs of 13,652,278 and 12,858,602 steps, replayed there). So with these counters each circuit
+  needs all 8 of its last gates, and a circuit of 16 or of 15 gates, if there is one, does not contain them.
   [The programs and the data](https://github.com/colpg/proving-ground-results/tree/master/certificates/three-of-seven-decoders)
   are in the results repository, and the record of the two circuits has the tables.
 - **Still open of the first four:** `maj7_le_16` and `thr3_6_le_12`.
