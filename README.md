@@ -162,6 +162,14 @@ refused.
   [The programs and the data](https://github.com/colpg/proving-ground-results/tree/master/certificates/three-of-seven-decoders)
   are in the results repository, and the record of the two circuits has the tables.
 - **Still open of the first four:** `maj7_le_16` and `thr3_6_le_12`.
+- **A computation says that `thr3_6_le_12` has no answer.** The maintainer published it on 2026-12-02. Every smallest
+  circuit for "at least 2 of 5" was listed, 22,338 circuits counting those that differ from a listed one only in a
+  table entry no input reaches, and 357,355,080 ways of adding two gates to them were tried. None decides whether
+  at least 3 of 6 inputs are true. So that function needs 13 gates, where the table above has 11 as the reported
+  lower bound, and the majority of seven needs at least 15, where it has 14. This is a computation and not a
+  Lean proof, so both problems stay open here: `thr3_6_le_12` would be closed by a proof of
+  `thr3_6_le_12_neg`. The record, with its programs, its certificates and what could be wrong with it, is
+  [certificates/threshold-three-of-six](https://github.com/colpg/proving-ground-results/tree/master/certificates/threshold-three-of-six).
 - **One search by the maintainer, which settled nothing.** For `thr3_6_le_12`, a circuit of 12
   gates that decides whether at least 3 of 6 inputs are true, the question was written as a
   formula of 1,588 variables and 265,677 clauses and given to a SAT solver twice, with different
