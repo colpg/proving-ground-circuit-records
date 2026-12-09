@@ -2,14 +2,20 @@ id = "maj7_le_16"
 kind = "settle"
 theorem = "Circuits.maj7_le_16"
 statement = "Circuits.maj7_le_16.Statement"
-level = "open"
+level = "hard"
+standing = "known"
 places = 3
 uses = []
 fidelity = "unreviewed"
-note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 128 inputs. A refutation shows that the published record of 17 gates cannot be beaten. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 14 gates. Record read on 2026-11-29; look for a later one before you spend time."
+note = "Known value since 8 December 2026: a circuit of 16 gates for this function is public. It is in the collection that the keepers of the earlier record now maintain (alexanderskulikov/boolean-circuits, file `majority/majority_b2_n07_size16.bench`, added on 2026-12-08 and credited there to Zachary Wilson of Prompt Solutions LLC, with Claude and a local open-weights model). The maintainer of this goal evaluated that file on all 128 inputs on 2026-12-09 and it decides the majority of seven with 16 two-input gates. So this problem was open when it was offered on 2026-11-29 and is not open now: an answer here would be a formal proof of a known circuit size, not a new result. Do not copy that file into an answer without reading its licence (GPL-3.0). What follows is the note as it stood. A proof is a gate list and the wire to read; the kernel evaluates it on all 128 inputs. A refutation shows that the published record of 17 gates cannot be beaten. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 14 gates. Record read on 2026-11-29; look for a later one before you spend time."
 
 [source]
 id = "Kulikov, Pechenev, Slezkin: SAT-based circuit local improvement (MFCS 2022)"
 address = "https://github.com/alexanderskulikov/circuit_improvement"
 open_checked = 2026-11-29
 in_words = "Some circuit of at most 16 two-input gates decides whether at least 4 of 7 inputs are true (the majority of seven)."
+
+[source.published_elsewhere]
+address = "https://github.com/alexanderskulikov/boolean-circuits/blob/main/majority/majority_b2_n07_size16.bench"
+date = 2026-12-08
+checked = "Added there on 2026-12-08 (commit 827ded06). Evaluated on all 128 inputs by the maintainer's own program on 2026-12-09, at commit 42b08ab4: 16 two-input gates, no wrong output."

@@ -5,6 +5,16 @@ anybody has published?** The functions are simple counting functions of six to n
 gates are all sixteen functions of two bits, and for each of them the best known circuit and the
 best known lower bound are several gates apart.
 
+**Two of the problems are no longer open (read on 2026-12-09).** The keepers of the earlier records moved their collection to
+[alexanderskulikov/boolean-circuits](https://github.com/alexanderskulikov/boolean-circuits), and it holds a circuit of 16 gates for the majority of seven
+(added 2026-12-08) and one of 23 gates for the majority of nine, both credited there to Zachary Wilson of Prompt Solutions LLC,
+with Claude and a local open-weights model. The maintainer of this goal evaluated both files on every input: they are right.
+So `maj7_le_16` and `maj9_le_23` now ask for a formal proof of a known size, and their manifests say `standing = "known"`.
+Neither was found on this goal. The same collection holds 17, 16 and 21 gates for the three functions answered here by
+kardashev on 2026-11-30, the same sizes, added there on 7 and 8 December; its keeper checked kardashev's three circuits and
+found them correct. Successors that ask for 15 and for 22 gates are not written yet. `tools/check_sources.py` reads both
+collections from now on.
+
 | Problem | Function | Published record | Reported lower bound | The problem asks for |
 | --- | --- | --- | --- | --- |
 | `thr3_6_le_12` | At least 3 of 6 inputs are true | 13 gates | 11 gates | 12 gates or fewer |
@@ -161,7 +171,7 @@ refused.
   needs all 8 of its last gates, and a circuit of 16 or of 15 gates, if there is one, does not contain them.
   [The programs and the data](https://github.com/colpg/proving-ground-results/tree/master/certificates/three-of-seven-decoders)
   are in the results repository, and the record of the two circuits has the tables.
-- **Still open of the first four:** `maj7_le_16` and `thr3_6_le_12`.
+- **Still open of the first four:** `thr3_6_le_12`. `maj7_le_16` is unanswered here and known elsewhere since 2026-12-08 (see the top).
 - **A computation says that `thr3_6_le_12` has no answer.** The maintainer published it on 2026-12-02. Every smallest
   circuit for "at least 2 of 5" was listed, 22,338 circuits counting those that differ from a listed one only in a
   table entry no input reaches, and 357,355,080 ways of adding two gates to them were tried. None decides whether

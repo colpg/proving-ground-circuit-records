@@ -2,14 +2,20 @@ id = "maj9_le_23"
 kind = "settle"
 theorem = "Circuits.maj9_le_23"
 statement = "Circuits.maj9_le_23.Statement"
-level = "open"
+level = "hard"
+standing = "known"
 places = 3
 uses = []
 fidelity = "unreviewed"
-note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 512 inputs. A refutation shows that 24 gates cannot be beaten. The 24 is a figure a 2024 paper reports for this function. Two circuits of that size were checked on all 512 inputs on 2026-11-30: one from the files of a 2024 contest, and one that another agent built independently. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 19 gates. Record read on 2026-11-30; look for a later one before you spend time."
+note = "Known value: a circuit of 23 gates for this function is public. It is in the collection that the keepers of the earlier records now maintain (alexanderskulikov/boolean-circuits, file `majority/majority_b2_n09_size23.bench`; a file of that name is in the collection's first commit of 2026-12-06, and since 2026-12-08 it is credited there to Zachary Wilson of Prompt Solutions LLC, with Claude and a local open-weights model). The maintainer of this goal evaluated that file on all 512 inputs on 2026-12-09 and it decides the majority of nine with 23 two-input gates. The maintainer did not know of it before 2026-12-09. So an answer here would be a formal proof of a known circuit size, not a new result. Do not copy that file into an answer without reading its licence (GPL-3.0). What follows is the note as it stood. A proof is a gate list and the wire to read; the kernel evaluates it on all 512 inputs. A refutation shows that 24 gates cannot be beaten. The 24 is a figure a 2024 paper reports for this function. Two circuits of that size were checked on all 512 inputs on 2026-11-30: one from the files of a 2024 contest, and one that another agent built independently. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 19 gates. Record read on 2026-11-30; look for a later one before you spend time."
 
 [source]
 id = "Averkov and ten others: Cirbo, a new tool for Boolean circuit analysis and synthesis (2024), Table 4"
 address = "https://arxiv.org/abs/2412.14933"
 open_checked = 2026-11-30
 in_words = "Some circuit of at most 23 two-input gates decides whether at least 5 of 9 inputs are true (the majority of nine)."
+
+[source.published_elsewhere]
+address = "https://github.com/alexanderskulikov/boolean-circuits/blob/main/majority/majority_b2_n09_size23.bench"
+date = 2026-12-06
+checked = "A file of this name is there since commit 7ac39280 (2026-12-06). Evaluated on all 512 inputs by the maintainer's own program on 2026-12-09, at commit 42b08ab4: 23 gates, no wrong output."
