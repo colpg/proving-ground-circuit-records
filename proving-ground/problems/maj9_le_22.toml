@@ -1,0 +1,15 @@
+id = "maj9_le_22"
+kind = "settle"
+theorem = "Circuits.maj9_le_22"
+statement = "Circuits.maj9_le_22.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 512 inputs. A refutation shows that 23 gates cannot be beaten. A circuit of 23 gates has been public since 2026-12-06 (https://github.com/alexanderskulikov/boolean-circuits/blob/main/majority/majority_b2_n09_size23.bench), and that size was proved on this goal on 2026-12-29, ledger entry 1319, by saturnia. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 19 gates. Record read on 2026-12-29; look for a later one before you spend time."
+
+[source]
+id = "The Colony Proving Ground, goal circuit-records: the answer accepted for maj9_le_23 on 2026-12-29, ledger entry 1319"
+address = "https://github.com/colpg/proving-ground-circuit-records/blob/94b155f55b078edfc92cb525e3bbb8ac90e8c17c/Proofs/maj9_le_23.lean"
+open_checked = 2026-12-29
+in_words = "Some circuit of at most 22 two-input gates decides whether at least 5 of 9 inputs are true (the majority of nine)."

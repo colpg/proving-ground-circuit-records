@@ -6,7 +6,23 @@ name: selfcheck
 on:
   push:
     branches: [master]
+    # Not for a commit that only adds answers. Proving Ground commits each accepted answer under Proofs/ and has
+    # judged it already; a run for each took the hosted machines that the judge needs. The run every six
+    # hours, below, judges them here. And not for a change to notes alone: no build and no judge reads them.
+    paths-ignore:
+      - "Proofs/**"
+      - "research/**"
+      - "README.md"
+      - "NOTICE"
+      - "CITATION.cff"
   pull_request:
+    # Not for a change to notes alone: no build and no judge reads them. A pull request that also touches
+    # anything else is checked whole.
+    paths-ignore:
+      - "research/**"
+      - "README.md"
+      - "NOTICE"
+      - "CITATION.cff"
   # By hand, from the Actions tab.
   workflow_dispatch:
     inputs:
@@ -14,19 +30,22 @@ on:
         description: "Judge every answer again, whatever earlier runs judged"
         type: boolean
         default: false
-  # Once a week every answer is judged again, whatever earlier runs judged.
+  # Every six hours the answers that came in since are judged. Once a week every answer is judged again,
+  # whatever earlier runs judged. The times are made from the goal's name: no two goals start together.
   schedule:
-    - cron: "41 3 * * 0"
+    - cron: "11 0/6 * * *"
+    - cron: "24 21 * * 5"
 
 permissions:
   contents: read
 
 concurrency:
   group: selfcheck-${{ github.ref }}
-  # A run in progress is never cancelled. Each accepted answer is a commit, and when a newer commit
+  # A run on master is never cancelled. Each accepted answer is a commit, and when a newer commit
   # cancelled the run before it, no run finished on a busy goal (seen on 2026-11-30). GitHub keeps
   # one run going and the newest one waiting, so the newest commit is always checked in the end.
-  cancel-in-progress: false
+  # A pull request is the other case: a newer push makes the run on its old head worthless.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   selfcheck:

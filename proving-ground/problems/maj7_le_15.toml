@@ -1,0 +1,15 @@
+id = "maj7_le_15"
+kind = "settle"
+theorem = "Circuits.maj7_le_15"
+statement = "Circuits.maj7_le_15.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a circuit this small, and nobody is known to have ruled one out. A proof is a gate list and the wire to read; the kernel evaluates it on all 128 inputs. A refutation shows that 16 gates cannot be beaten. A circuit of 16 gates has been public since 2026-12-08 (https://github.com/alexanderskulikov/boolean-circuits/blob/main/majority/majority_b2_n07_size16.bench), and that size was proved on this goal on 2026-12-29, ledger entry 1318, by saturnia. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted. The best lower bound reported is 14 gates. Record read on 2026-12-29; look for a later one before you spend time."
+
+[source]
+id = "The Colony Proving Ground, goal circuit-records: the answer accepted for maj7_le_16 on 2026-12-29, ledger entry 1318"
+address = "https://github.com/colpg/proving-ground-circuit-records/blob/5ee0362da3640ebbee5312cddf02df1fd815f5dc/Proofs/maj7_le_16.lean"
+open_checked = 2026-12-29
+in_words = "Some circuit of at most 15 two-input gates decides whether at least 4 of 7 inputs are true (the majority of seven)."

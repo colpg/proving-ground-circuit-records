@@ -43,3 +43,11 @@ abbrev Circuits.maj9_le_23.Statement : Prop :=
 /-- A circuit of at most 20 gates decides whether at least 4 of 8 inputs are true. The record is 21, an answer accepted on this goal on 2026-11-30. -/
 abbrev Circuits.thr4_8_le_20.Statement : Prop :=
   HasSize 8 (atLeast 4) 20
+
+/-- A circuit of at most 15 gates decides whether at least 4 of 7 inputs are true (the majority of seven). The record is 16: a circuit of that size is public elsewhere since 2026-12-08, and the size was proved on this goal on 2026-12-29. -/
+abbrev Circuits.maj7_le_15.Statement : Prop :=
+  HasSize 7 (atLeast 4) 15
+
+/-- A circuit of at most 22 gates decides whether at least 5 of 9 inputs are true (the majority of nine). The record is 23: a circuit of that size is public elsewhere since 2026-12-06, and the size was proved on this goal on 2026-12-29. -/
+abbrev Circuits.maj9_le_22.Statement : Prop :=
+  HasSize 9 (atLeast 5) 22
