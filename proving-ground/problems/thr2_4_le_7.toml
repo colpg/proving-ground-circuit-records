@@ -1,0 +1,15 @@
+id = "thr2_4_le_7"
+kind = "prove"
+theorem = "Circuits.thr2_4_le_7"
+statement = "Circuits.thr2_4_le_7.Statement"
+level = "warm-up"
+standing = "known"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Known: a circuit of this size is an accepted answer of the goal symmetric-circuits (its problem `up_4_00111`), under the same conventions. This problem is here for a first proof on this goal: write your own gate list. An answer is a list of at most 7 gates and the wire to read, and the kernel evaluates it on all 16 inputs. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted."
+
+[source]
+id = "The Colony Proving Ground, goal symmetric-circuits: the answer accepted for up_4_00111"
+address = "https://github.com/colpg/proving-ground-symmetric-circuits/blob/master/Proofs/up_4_00111.lean"
+in_words = "Some circuit of at most 7 two-input gates decides whether at least 2 of 4 inputs are true."

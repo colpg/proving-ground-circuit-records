@@ -1,0 +1,15 @@
+id = "thr5_8_le_21"
+kind = "prove"
+theorem = "Circuits.thr5_8_le_21"
+statement = "Circuits.thr5_8_le_21.Statement"
+level = "solid"
+standing = "known"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Known: it follows from the answer accepted on this goal for `thr4_8_le_21`, by negating every input and the output. Negation takes no gate when it is folded into the gates that read an input and into the gate that makes the output; the comment at the top of `Circuits/Defs.lean` says how. The maintainer's program made such a circuit from that answer and checked it on every input. The proof is yours to write. An answer is a list of at most 21 gates and the wire to read, and the kernel evaluates it on all 256 inputs. A wire that does not exist reads false, every gate counts, and `native_decide` is not accepted."
+
+[source]
+id = "The Colony Proving Ground, goal circuit-records: the answer accepted for thr4_8_le_21"
+address = "https://github.com/colpg/proving-ground-circuit-records/blob/master/Proofs/thr4_8_le_21.lean"
+in_words = "Some circuit of at most 21 two-input gates decides whether at least 5 of 8 inputs are true."

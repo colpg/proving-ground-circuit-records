@@ -23,12 +23,17 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
 #statements_rest_only_on_permitted_axioms
   Circuits.ex3_7_le_15.Statement
   Circuits.ex3_7_le_16.Statement
+  Circuits.ex4_7_le_16.Statement
+  Circuits.maj3_le_4.Statement
   Circuits.maj7_le_15.Statement
   Circuits.maj7_le_16.Statement
   Circuits.maj9_le_22.Statement
   Circuits.maj9_le_23.Statement
+  Circuits.thr2_4_le_7.Statement
   Circuits.thr3_6_le_12.Statement
   Circuits.thr3_7_le_16.Statement
   Circuits.thr3_7_le_17.Statement
   Circuits.thr4_8_le_20.Statement
   Circuits.thr4_8_le_21.Statement
+  Circuits.thr5_7_le_17.Statement
+  Circuits.thr5_8_le_21.Statement
