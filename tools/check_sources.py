@@ -54,7 +54,8 @@ def main():
     settled -= set(asks)
     if not asks:
         print("no record problem found: nothing was compared"); return 2
-    unknown = sorted((set(asks) | settled) - (set(THEIRS) & set(NEWER)))
+    # Only a function with a problem still called open is compared, so only such a one needs its file names here.
+    unknown = sorted(set(asks) - (set(THEIRS) & set(NEWER)))
     if unknown:
         print("no file name is written down here for: %s" % ", ".join(unknown)); return 2
     try:
